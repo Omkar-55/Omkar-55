@@ -10,7 +10,7 @@ An agent that can freeze a bank card needs more than a good prompt. It needs rul
 
 | [Enterprise Agent Lab](https://github.com/Omkar-55/enterprise-agent-lab) | [Bank Teller](https://github.com/Omkar-55/bank-teller) |
 |---|---|
-| **Many small builds.** 100+ agent demos and skills for everyday business work: planning a roadmap, entering invoices, triaging claims, answering calls. They run on a laptop without an API key. | **One full product.** A support agent for banks that follows the bank's own policies. It can freeze a card or file a dispute, but nothing changes until the customer approves. |
+| 100+ agent demos and skills for everyday business work: planning a roadmap, entering invoices, triaging claims, answering calls. They run on a laptop without an API key. | A support agent for banks that follows the bank's own policies. It can freeze a card or file a dispute, but nothing changes until the customer approves. |
 | **Where it stands:** tested offline on made-up data, with rules in place of a live model. Its computer use agents recovered from [about 9 in 10 failures planted on purpose](https://github.com/Omkar-55/enterprise-agent-lab/blob/main/computer_use_agents/WHAT_BROKE.md). | **Where it stands:** in progress, with a live demo on made-up data. [First scores](https://github.com/Omkar-55/bank-teller#results), on the tasks used to build it: 7 of 7 safety cases and 4 of 9 customer journeys passed. One journey ordered a card it shouldn't have. The code now blocks that, and a full rerun is next. |
 | **[Pick from five demos](https://github.com/Omkar-55/enterprise-agent-lab#start-here)** | **[Try the live demo](https://bank-teller-bo7pcsvcia-as.a.run.app)** |
 
